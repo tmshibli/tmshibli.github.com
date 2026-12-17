@@ -89,13 +89,13 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
   position:relative;
   width:clamp(44px,6vw,60px);
   aspect-ratio:1;
-  border-radius:8px;
+  border-radius:3px;
   border:1.5px solid rgba(193,154,107,.55);
   display:grid;
   place-items:center;
   font-family:'Inter',sans-serif;
-  font-weight:300;
-  font-size:clamp(.85rem,1.6vw,1.1rem);
+  font-weight:600;
+  font-size:clamp(.95rem,1.8vw,1.3rem);
   color:var(--amber);
   box-shadow:0 0 0 4px rgba(151,88,59,.14),inset 0 0 14px rgba(151,88,59,.28);
   flex-shrink:0;
@@ -115,7 +115,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
   content:"";
   position:absolute;
   inset:2px;
-  border-radius:6px;
+  border-radius:3px;
   background:rgba(31,42,68,.94);
   z-index:1;
 }
@@ -135,9 +135,9 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 /* NAME : INTER 300 */
 .name{
   font-family:'Inter',sans-serif;
-  font-weight:300;
+  font-weight:900;
   text-transform:uppercase;
-  font-size:clamp(1.9rem,6vw,4.6rem);
+  font-size:clamp(1.8rem,4.7vw,3.6rem);
   line-height:1;
   letter-spacing:.04em;
   background:var(--grad);
@@ -548,44 +548,63 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
  <div class="hint" aria-hidden="true"><span>Scroll</span><span>↓</span></div>
 </header>
 
+
 <!-- PAGE 2 : FRACTURE LAB SCROLL PANELS -->
 <main class="site" id="site"><div class="pwrap" id="pwrap"><div class="panel" id="panel">
  <span class="edge" aria-hidden="true"></span>
  <div class="pc">
- <div class="tag">⟐ Design · Develop · Automate</div>
- <h1>✦ Calm systems for busy founders.</h1>
- <p class="sub">FRACTURE · PROBE · FUSE · SHIP</p>
+
+ <div class="tag">⟐ Your Vision · Our Expertise · Smarter Growth</div>
+
+ <h1>✦ busy founders focus on what matters</h1>
+
+ <p class="sub">STRATEGIZE · CREATE · AUTOMATE · GROW</p>
+
  <div class="dv"></div>
  <div class="dotline" aria-hidden="true"></div>
- <div class="ins"><span class="mouse"><i></i></span><span id="ins">Scroll to fracture the idea</span></div>
+
+ <div class="ins"><span class="mouse"><i></i></span><span id="ins">Scroll to discover how we help</span></div>
 
  <div class="stack" aria-live="polite">
-<p class="mt active">You didn't start a business to answer the same email forty times a week, on repeat.</p>
-  <p class="mt">So we map where the hours actually go — quotes, replies, invoices, follow-ups — and find what can run itself.</p>
-  <p class="mt">Design, code, and automation fused into one calm system: documented, handed over, and yours to keep.</p>
-  <p class="mt fin">Then we ship it — and stay close until it runs without you.</p>
+
+  <p class="mt active">Running a business is demanding enough. You shouldn't have to manage every website update, marketing task, customer inquiry, and repetitive process yourself.</p>
+
+  <p class="mt">We're here to support busy founders with creative branding, digital marketing, modern websites, and eCommerce solutions that help their businesses stand out.</p>
+
+  <p class="mt">From AI assistants and intelligent RAG systems to n8n workflows and business automation, we simplify everyday operations so you can focus on what matters most.</p>
+
+  <p class="mt fin">Think of us as your digital growth partner — turning your ideas into action, saving you valuable time.</p>
+
  </div>
 
  <div class="meter">
-  <div class="mh"><span>Refining</span><strong id="pct">0%</strong></div>
+  <div class="mh"><span>Our Approach</span><strong id="pct">0%</strong></div>
   <div class="trk"><div class="fill" id="fill"></div></div>
   <ol class="marks" id="marks">
-   <li class="mk"><span class="d"></span>Fracture</li><li class="mk"><span class="d"></span>Probe</li><li class="mk"><span class="d"></span>Fuse</li><li class="mk"><span class="d"></span>Ship</li>
+   <li class="mk"><span class="d"></span>Understand</li>
+   <li class="mk"><span class="d"></span>Create</li>
+   <li class="mk"><span class="d"></span>Automate</li>
+   <li class="mk"><span class="d"></span>Grow</li>
   </ol>
  </div>
 
- <div class="svc"><span class="a">Websites</span><span>Automations</span><span>AI Assistants</span></div>
- <p class="trust"><i class="fas fa-check"></i> Fixed quotes &nbsp;·&nbsp; <i class="fas fa-check"></i> No hidden fees &nbsp;·&nbsp; <i class="fas fa-check"></i> You own everything &nbsp;·&nbsp; <i class="fas fa-check"></i> Support after launch</p>
+ <div class="svc"><span class="a">Brand & Web</span><span>AI & Automation</span><span>Digital Marketing</span></div>
+
+ <p class="trust"><i class="fas fa-check"></i> Founder-focused Support &nbsp;·&nbsp; <i class="fas fa-check"></i> Transparent Pricing &nbsp;·&nbsp; <i class="fas fa-check"></i> Tailored Solutions &nbsp;·&nbsp; <i class="fas fa-check"></i> Ongoing Partnership</p>
+
  <div class="sweepline" aria-hidden="true"></div>
- <div class="sh" id="sh">Scroll to refine ↓</div>
+ <div class="sh" id="sh">Scroll with confidence ↓</div>
+
+ </div>
 </div></div></div></main>
+
 
 <!-- PAGE 3a : BACKGROUND CURTAIN (Experience + Education) -->
 <section class="curtain curtain--edu" id="eduCurtain" aria-label="Background &amp; Journey">
   <div class="curtain-half curtain-half--left">
     <div class="curtain-visual">
       <div class="cv-content">
-        <span class="cv-num">Background</span>
+        <span class="cv-num">root</span>
         <span class="cv-label">Background</span>
         <span class="cv-desc">Experience · Education</span>
       </div>
@@ -597,7 +616,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
       <h2 class="cc-title"> Craft first, <span>systems next</span>.</h2>
       <p class="cc-lead">Started in design. Learned marketing the hard way. Then spent a decade turning both into systems — proof that craft and structure can live in one place.</p>
 
-      <div class="cc-tag" style="margin-top:.2rem">Experience</div>
+      <div class="cc-tag" style="margin-top:.2rem">Relevance</div>
       <div class="timeline">
         <div class="tl-item">
           <div class="tl-year">Nov 2019 — Present</div>
@@ -615,11 +634,11 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
       <div class="timeline">
         <div class="tl-item">
           <div class="tl-year">Postgraduate</div>
-          <h3>Master of Business Administration (MBA)</h3>
+          <h3>Master of Business Administration</h3>
         </div>
         <div class="tl-item">
           <div class="tl-year">Undergraduate</div>
-          <h3>Bachelor of Arts (Hons)</h3>
+          <h3>Bachelor of Arts</h3>
         </div>
       </div>
     </div>
@@ -632,7 +651,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
   <div class="curtain-half curtain-half--left">
     <div class="curtain-content">
       <div class="cc-tag">Ethos &amp; Trust</div>
-      <h2 class="cc-title">Built on trust. Driven by <span>passion</span>.</h2>
+      <h2 class="cc-title">Built on trust. <br/> Driven by <span>passion</span>.</h2>
       <p class="cc-lead">Two things have stayed constant through every chapter: a deep respect for what clients entrust me with, and a genuine love for the craft itself.</p>
 
       <div class="timeline">
