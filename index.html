@@ -14,7 +14,7 @@
 <meta property="og:description" content="We build the website. Then we build the system behind it. Websites, automations and AI assistants for founders." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Professional Full-stack Web Developer" />
-    <meta name="google-site-verification" content="Z9wKCFhtszvGzxkXMJjnzZcgntUWOSM1XEOIIpXayxU" />
+ <meta name="google-site-verification" content="Z9wKCFhtszvGzxkXMJjnzZcgntUWOSM1XEOIIpXayxU" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Federant&display=swap" rel="stylesheet" />
@@ -84,7 +84,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 @keyframes fu{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .brand{display:flex;align-items:center;gap:35px;margin-bottom:1.1rem}
 
-/* ===== TM LOGO : SQUARE + LINE ANIMATION + TM TEXT ANIMATION ===== */
+/* ===== TM LOGO ===== */
 .logo{
   position:relative;
   width:clamp(44px,6vw,60px);
@@ -307,34 +307,6 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
   letter-spacing:.28em;
   color:rgba(232,223,211,.65);
   text-transform:uppercase;
-}
-
-/* IMAGE WITH BLUR + WATER-LIKE FLOAT */
-.cv-img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  z-index:0;
-  opacity:0;
-  filter:blur(18px) saturate(.65);
-  transform:translateY(18px) scale(1.04);
-  animation:
-    waterRise 1.5s var(--ease) .15s forwards,
-    waterFloat 7s ease-in-out 1.65s infinite;
-  pointer-events:none;
-  will-change:transform,filter,opacity;
-}
-@keyframes waterRise{
-  from{opacity:0;filter:blur(18px) saturate(.65);transform:translateY(18px) scale(1.04)}
-  to{opacity:1;filter:blur(0) saturate(1);transform:translateY(0) scale(1.02)}
-}
-@keyframes waterFloat{
-  0%,100%{transform:translate3d(0,0,0) rotate(0deg) scale(1.02)}
-  25%{transform:translate3d(-1.5%,1%,0) rotate(.4deg) scale(1.04)}
-  50%{transform:translate3d(1%,-1.2%,0) rotate(-.35deg) scale(1.03)}
-  75%{transform:translate3d(-.8%,.8%,0) rotate(.25deg) scale(1.045)}
 }
 
 /* Light content half */
@@ -693,7 +665,6 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
   </div>
   <div class="curtain-half curtain-half--right">
     <div class="curtain-visual">
-      <img class="cv-img" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD0YBrE9_5p9Qycfdw11DE5ia5OFmW5r7YKrMjm2w7WhiqbA92E7TPdfUxB0t5UQiPmknToHr0viHkQ-VEkRhhAVeNxZFjg0i7wAg9tsEzrZnS03W-ww2-n_I41D-zLijA08Klhr-pvAffcb9jljENHxwI_Qdtxj5Yl-KSK3jTmiLW-nj1WqJtua5gwXc/s1600/0003.jpeg" alt="Ethos and Trust visual" />
       <div class="cv-content">
         <span class="cv-num">02</span>
         <span class="cv-label">Ethos</span>
@@ -721,7 +692,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
     <div class="fgp"><span class="icon"><i class="far fa-user"></i></span><input type="text" name="name" id="user_name" placeholder="Your Full Name" required autocomplete="name" /></div>
     <div class="fgp"><span class="icon"><i class="far fa-envelope"></i></span><input type="email" name="email" id="user_email" placeholder="Your Email Address" required autocomplete="email" /></div>
     <div class="fgp"><span class="icon wc"><i class="fab fa-whatsapp"></i></span><input type="tel" name="whatsapp" id="user_whatsapp" placeholder="+880 1XXX-XXXXXX" required autocomplete="tel" inputmode="tel" /></div>
-    <div class="fgp"><span class="icon"><i class="far fa-calendar-alt"></i></span><input type="date" name="preferred_date" id="preferred_date" required aria-label="Preferred appointment date" /></div>
+    <div class="fgp"><span class="icon"><i class="fab fa-linkedin-in"></i></span><input type="text" name="linkedin" id="user_linkedin" placeholder="LinkedIn Profile / Company Page URL" required autocomplete="url" /></div>
    </div>
    <div class="fr">
     <div class="fgp"><span class="icon" style="align-self:flex-start;margin-top:.8rem"><i class="far fa-comment"></i></span><textarea name="message" id="user_message" placeholder="Tell me about your project, your goals, and what you need help with..." required></textarea></div>
@@ -890,8 +861,8 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
     youtube:       'https://youtube.com/@tmshibli',
     pinterest:     'https://www.pinterest.com/tmshibli',
     instagram:     'https://www.instagram.com/tmshibli',
-    fiverr:        'https://www.fiverr.com/tmshibli',
-    peopleperhour: 'https://www.peopleperhour.com/freelancer/tmshibli'
+    fiverr:        'https://go.fiverr.com/visit/?bta=1081694&brand=fiverrmarketplace',
+    peopleperhour: 'https://www.peopleperhour.com/site/register?rfrd=1651204.5'
   };
 
   function openDynamicLink(key){
@@ -1080,18 +1051,6 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
  apply(0);
 })();
 
-/* ===== APPOINTMENT DATE (TIME REMOVED) ===== */
-(function(){
-  var dateEl = document.getElementById('preferred_date');
-  if(!dateEl) return;
-
-  var today = new Date();
-  var y = today.getFullYear();
-  var mo = String(today.getMonth()+1).padStart(2,'0');
-  var d = String(today.getDate()).padStart(2,'0');
-  dateEl.min = y+'-'+mo+'-'+d;
-})();
-
 /* ===== CONTACT FORM ===== */
 const SERVICE_ID="service_y8sdaqg", ADMIN_TEMPLATE="template_hd8fd77", AUTO_REPLY_TEMPLATE="template_3b9dg0g", PUBLIC_KEY="xcPh9SQRAXxWOSSLz";
 emailjs.init(PUBLIC_KEY);
@@ -1108,13 +1067,6 @@ document.addEventListener('DOMContentLoaded', function(){
     statusDiv.textContent = msg || '';
   }
 
-  function fmtDate(v){
-    if(!v) return '';
-    return new Date(v+'T00:00:00').toLocaleDateString('en-GB', {
-      weekday:'long', day:'numeric', month:'long', year:'numeric'
-    });
-  }
-
   function normalizePhone(raw){
     var s = (raw||'').trim().replace(/[^\d+]/g,'');
     if(!s) return '';
@@ -1127,15 +1079,15 @@ document.addEventListener('DOMContentLoaded', function(){
   form.addEventListener('submit', function(e){
     e.preventDefault();
 
-    var name     = document.getElementById('user_name').value.trim();
-    var email    = document.getElementById('user_email').value.trim();
-    var waRaw    = document.getElementById('user_whatsapp').value.trim();
-    var dateVal  = document.getElementById('preferred_date').value;
-    var message  = document.getElementById('user_message').value.trim();
-    var whatsapp = normalizePhone(waRaw);
+    var name        = document.getElementById('user_name').value.trim();
+    var email       = document.getElementById('user_email').value.trim();
+    var waRaw       = document.getElementById('user_whatsapp').value.trim();
+    var linkedinVal = document.getElementById('user_linkedin').value.trim();
+    var message     = document.getElementById('user_message').value.trim();
+    var whatsapp    = normalizePhone(waRaw);
 
-    if(!name || !email || !whatsapp || !dateVal || !message){
-      setStatus('error', '⚠️ Please fill in all fields — including your preferred appointment date.');
+    if(!name || !email || !whatsapp || !linkedinVal || !message){
+      setStatus('error', '⚠️ Please fill in all fields — including your LinkedIn profile / company page URL.');
       return;
     }
 
@@ -1143,14 +1095,12 @@ document.addEventListener('DOMContentLoaded', function(){
     submitBtn.innerHTML = '<span class="btn-text"><i class="fas fa-spinner fa-spin"></i> Sending…</span>';
     setStatus('info', 'Sending your request…');
 
-    var dateLabel = fmtDate(dateVal);
-
     var params = {
       name: name,
       email: email,
       whatsapp: whatsapp,
+      linkedin: linkedinVal,
       service_type: 'Appointment Request',
-      preferred_date: dateLabel,
       message: message
     };
 
@@ -1159,8 +1109,8 @@ document.addEventListener('DOMContentLoaded', function(){
         setStatus('info', 'Sending confirmation to your inbox…');
         return emailjs.send(SERVICE_ID, AUTO_REPLY_TEMPLATE, {
           to_email: email, name: name,
-          whatsapp: whatsapp, service_type: 'Appointment Request',
-          preferred_date: dateLabel,
+          whatsapp: whatsapp, linkedin: linkedinVal,
+          service_type: 'Appointment Request',
           message: message
         });
       })
